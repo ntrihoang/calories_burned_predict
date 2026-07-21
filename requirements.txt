@@ -1,0 +1,5 @@
+pandas
+matplotlib
+scikit-learn
+joblib # Dùng để lưu mô hình đã huấn luyện xuống file và tải lại khi cần, tiện cho việc triển khai.
+statsmodels # phân tích thống kê chuyên sâu
